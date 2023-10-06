@@ -7,3 +7,7 @@ https://talentocloud.joyclass.com/login
 
 trilhas google
 https://www.cloudskillsboost.google/
+
+
+talentoso
+https://talentocloud.joyclass.com/login
