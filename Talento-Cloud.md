@@ -21,3 +21,7 @@ https://talentocloud.joyclass.com
 * Sabendo que o professor tem dificuldade de memorizar, informe como ele descobriu a cadeira em que houve a troca de alunos e qual a disciplina de cada um.  
 
 >> Realize essa atividade no WORD ou no Bloco de Notas, suba esse arquivo para algum repositório (como o Google Drive, o Dropbox ou o OneDrive) e compartilhe o link do arquivo no campo ao lado para que outros desenvolvedores possam analisá-lo.
+
+
+##vide aula 01 etapas de um algorítimo
+>entrada processamento e saída de dados
