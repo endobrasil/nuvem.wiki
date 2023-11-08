@@ -25,3 +25,32 @@ https://talentocloud.joyclass.com
 
 ##vide aula 01 etapas de um algorítimo
 >entrada processamento e saída de dados
+
+##desafio
+>Em uma inscrição, o usuário informou os seguintes dados:
+
+- Nome: José Almeida da Silva
+- CPF: 12345678900
+- RG: 9517530
+- Altura: 1,78
+- Endereço: Rua A, 380 – Centro – Recife/PE
+
+
+>No algoritmo, descreva como será:
+1. o identificador das variáveis;
+2. a declaração das variáveis com seus respectivos identificadores e tipos de dado;
+3. a utilização do comando de atribuição, apresentando identificador e dado.
+
+Elabore um algoritmo que possa descobrir, através de perguntas e respostas, em qual área de um restaurante uma pessoa ou grupo de pessoas precisa ser alocada.
+O restaurante tem três áreas: térreo, 1ro andar, e área externa.
+Clientes fumantes ou com animais de estimação precisam ser alocadas na área externa.
+Grupos de 5 ou mais precisam ser alocados no 1º andar, pois não dá para juntar mesas no térreo.
+Qualquer outro grupo de pessoas pode ser alocado no térreo. 
+
+
+
+# Introdução à Programação
+## Aula ao vivo 03: Fluxograma e estruturas de repetição
+* https://colab.research.google.com/ como ferramenta de desenvolvimento
+* https://miro.com/pt/ como ferramenta de fluxograma
+* apresentou o enquanto
