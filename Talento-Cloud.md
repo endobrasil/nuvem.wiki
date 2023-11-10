@@ -63,3 +63,7 @@ Sabendo que o professor tem dificuldade de memorizar, informe como ele descobriu
 * https://colab.research.google.com/ como ferramenta de desenvolvimento
 * https://miro.com/pt/ como ferramenta de fluxograma
 * apresentou o enquanto
+
+## encontro 02 introdução a python
+* correlação com programação anterior com python...
+@ ver sobre estilos arquiteturais em softwares
