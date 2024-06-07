@@ -2,6 +2,14 @@ to cadastrado nesses sites AWS, fazer alguma formação
 https://explore.skillbuilder.aws/pages/16/learner-dashboard
 https://www.aws.training/
 
+## estudar certificação
+* https://explore.skillbuilder.aws/learn/course/external/view/elearning/134/aws-cloud-practitioner-essentials
+* https://explore.skillbuilder.aws/learn/course/external/view/elearning/16805/aws-certified-cloud-practitioner-perguntas-de-pratica-oficiais-clf-portugues-brasil-aws-certified-cloud-practitioner-official-practice-question-set-clf-c02-portuguese-brazil
+* https://github.com/digitalinnovationone/aws-clf-c02/wiki
+* https://cloud.contentraven.com/awspartners/DigitalInnovationOne/content-viewer/521654/1/11/0
+
+
+
 https://talentocloud.joyclass.com/login
 
 
