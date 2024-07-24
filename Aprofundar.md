@@ -10,6 +10,10 @@ https://www.aws.training/
 
 
 
+Criando Infra na AWS com Terraform (IaC)
+https://www.youtube.com/watch?v=BslJdgv_I2c
+https://aws.amazon.com/pt/what-is/iac/
+
 https://talentocloud.joyclass.com/login
 
 
